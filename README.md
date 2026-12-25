@@ -4,7 +4,13 @@
 
 An agent skill that answers **"will they do it, and will they do it again?"** for digital products and marketing. Every opinion it gives names the principle behind it *and* whether that principle survived replication.
 
-You give it an onboarding nobody finishes, a paywall nobody picks, an ad with impressions and no clicks, a pipeline that likes the demo and never buys. It tells you what's blocking the behaviour, which lever to pull first, and what would make it manipulation.
+You give it an onboarding nobody finishes, a paywall nobody picks, an ad with impressions and no clicks, a pipeline that likes the demo and never buys. It tells you what's blocking the behaviour, which lever to pull first, and which of the fixes on the table are nudges and which are dark patterns with a style guide.
+
+## Why the evidence labels
+
+Half the famous effects on the pop-psychology shelf did not survive replication. Ego depletion: dead in 23 labs. Loss aversion as a universal law: contested since 2018. "Habits take 21 days": a plastic surgeon's anecdote. A skill that cites these as facts will confidently design the wrong thing, so every principle here carries a status, **robust**, **contextual**, **controversial**, **failed replication**, or **practitioner**, and the contested ones are framed as tests, never as defaults.
+
+Most behavioural-design advice is a 2014 blog post with a logo. This one reads the replication tables.
 
 ## What it's for
 
@@ -30,15 +36,25 @@ You give it an onboarding nobody finishes, a paywall nobody picks, an ad with im
 /behavioural-design guide: switch interview guide for our distributor segment
 ```
 
+A finding looks like this:
+
+```
+[B3] No reason to act now — pricing page, below the fold
+Principle: hyperbolic discounting (robust); timing (EAST)
+Problem: the trial promises value "over time" and asks for a decision today; the cost is now, the benefit is discounted to nothing
+Fix: show the first-week outcome on the page; start the paid clock on first use, not on sign-up
+Ethics: pass, provided the first-week outcome is real
+```
+
 ## The usual suspects
 
 Fogg (B=MAP) · Hook Model · COM-B · CREATE · Four Forces of Progress · EAST / MINDSPACE · nudge and choice architecture · SDT · Octalysis · Rogers · Cialdini · hyperbolic discounting · fresh start · anchoring · default · social proof · reactance · Mathur's dark patterns
 
-It applies only the 2–5 principles that fit your problem, and it never cites one without its status: **robust**, **contextual**, **controversial**, **failed replication**, or **practitioner**. Loss framing is a variant to test, not a law. "Habits take 21 days" is a myth. The chasm is a hypothesis.
+Reciting all forty would be a lecture. It applies the 2–5 that fit your problem, in a fixed order of preference: **ability before motivation** (make it easier before you make it more attractive), **architectural before campaign** (defaults and integrations persist; messages fade), and **never fabricate scarcity, urgency or social proof** (a hard rule, not a preference).
 
 ## Where it stops
 
-It does not do usability, layout, states or feedback: that's [`interaction-design`](https://github.com/ans-4175/interaction-design-skills). Peak-End, Zeigarnik and goal-gradient live there and are referenced, not repeated. If the user can't operate the screen, no behavioural lever helps; the skill hands those findings over.
+It does not do usability, layout, states or feedback: that's [`interaction-design`](https://github.com/ans-4175/interaction-design-skills). Peak-End, Zeigarnik and goal-gradient live there and are referenced, not repeated. If the user can't find the button, no behavioural lever helps; the skill hands those findings over, and so should you.
 
 ## Install
 
@@ -51,17 +67,30 @@ otherwise run the curl one-liner from the README. Don't overwrite any existing s
 Afterwards, confirm where SKILL.md landed and tell me to restart the session and run /behavioural-design.
 ```
 
-Or from a clone:
+Or pick your speed:
 
+**One command, via [skills.sh](https://skills.sh)** (needs Node)
 ```bash
-git clone <repo-url> ~/workspaces/behavioural-design
+npx skills add ans-4175/behavioural-design-skills
+```
+
+**One command, no Node, no clone**
+```bash
+curl -fsSL https://raw.githubusercontent.com/ans-4175/behavioural-design-skills/main/install.sh | bash
+# changed your mind:
+curl -fsSL https://raw.githubusercontent.com/ans-4175/behavioural-design-skills/main/install.sh | bash -s -- --uninstall
+```
+
+**Clone it if you plan to tinker**
+```bash
+git clone https://github.com/ans-4175/behavioural-design-skills ~/workspaces/behavioural-design
 cd ~/workspaces/behavioural-design
 ./install.sh             # symlink: edit the repo, the agent sees it immediately
 ./install.sh --copy      # copy, for machines where the repo won't stay
-./install.sh --uninstall
+./install.sh --uninstall # remove what it installed
 ```
 
-`install.sh` installs into `~/.agents/skills`, `~/.claude/skills` and `$CLAUDE_CONFIG_DIR/skills` (if set). It never overwrites a folder it didn't create.
+`install.sh` installs into `~/.agents/skills`, `~/.claude/skills` and `$CLAUDE_CONFIG_DIR/skills` (if set). It never overwrites a folder it didn't create. Re-run the curl line to update.
 
 **It speaks only when spoken to.** The skill sets `disable-model-invocation: true`, so it stays out of your context until you type `/behavioural-design`. To let your agent call it on its own, delete that line from `SKILL.md`.
 
@@ -81,7 +110,7 @@ skills/behavioural-design/
     SOURCES.md
 ```
 
-`SKILL.md` stays small; the agent opens a reference only when the task needs it.
+`SKILL.md` stays small (about 1,600 words); the agent opens a reference only when the task needs it.
 
 ## Credits
 
