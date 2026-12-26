@@ -61,10 +61,10 @@ The five families group principles by mechanism, not by the book they came from:
 
 **Zeigarnik — moderate, mixed replication.** Open loops stay in mind; requires autosave and real resumability. `interaction-design`.
 
-**Curiosity gap — moderate.** Loewenstein (1994): curiosity arises when a felt gap in knowledge becomes salient. The mechanism behind hooks and open loops.
-- Marketing: a headline that opens a question the body resolves. Product: "see what changed" patterns.
-- Misuse: clickbait without resolution; users learn.
-- Neighbours: pattern interrupt, variable reward.
+**Curiosity gap — contextual, curvilinear.** Loewenstein (1994): curiosity arises when a felt gap in knowledge becomes salient. The mechanism behind hooks and open loops, but not a rule: Aubin Le Quéré and Matias (2025), a registered-report meta-analysis of 8,977 headline experiments (Upworthy archive), found that concreteness raises click-through only when the baseline is too vague, and lowers it once headlines are already too concrete; curiosity peaks at middling confidence about the answer (Kang et al. 2009). Nine earlier experiments disagreed because they treated the gap as binary. Too vague also draws platform penalties and persuasion knowledge.
+- Marketing: a headline that opens a question the body resolves, calibrated to what the audience already knows. Product: "see what changed" patterns.
+- Misuse: clickbait without resolution; open loops used in every ad (the pattern is recognised and skipped). Users learn.
+- Neighbours: pattern interrupt, variable reward, persuasion knowledge (below), `formats-social.md` hook typology.
 
 **Fresh start effect — robust in the field.** Dai, Milkman and Riis (2014): searches for "diet", gym visits and stickK commitments rise after temporal landmarks (week, month, year, semester, birthday, holiday). Mechanism (proposed, not directly tested): new mental accounting period, separation from past failures, big-picture view.
 - Product: re-engagement on Mondays or the 1st; start trials at month start. Marketing: campaign timing around fiscal years, Mondays, post-incident.
@@ -150,3 +150,25 @@ The five families group principles by mechanism, not by the book they came from:
 **Reactance — robust.** Brehm (1966): threatened freedom invites resistance. The backfire principle: audit every hard nudge for it (repeat pop-ups, fake urgency, "don't close this page"). Neighbours: commitment (voluntary or it backfires), dark patterns.
 
 **Cognitive dissonance — moderate.** Festinger (1957). Product: showing a computed truth (real age) makes lying harder. Neighbours: commitment, consistency.
+
+## Messages, stories and creators
+
+Three principles that decide whether a message is resisted or let in. They matter most in social feeds, where the viewer did not ask for the message.
+
+**Persuasion knowledge — robust as a model.** Friestad and Wright (1994): consumers learn marketers' tactics and cope with them. Eisend and Tarrahi (2022), meta-analysis of 173 samples: persuasion knowledge consistently attenuates advertising effectiveness, with contextual moderators. Van Reijmersdal et al. (2016): three resistance routes to disclosure, counterarguing, irritation and lower purchase intent, fully mediating the effect on brand attitude. In UGC feeds, over-polished creative reads as an ad and is skipped (practitioner, consistent with the model).
+- Use: remove unnecessary ad tells (logo before value, stock footage, hard sell in second one, a cliffhanger shape in every ad); keep disclosure, which is required. Native style is not disguise.
+- Neighbours: reactance, narrative transportation, `formats-social.md`, `ethics.md`.
+
+**Narrative transportation — robust, meta-analytic.** Green and Brock (2000): being transported into a story lowers counterarguing. Van Laer et al. (2014), meta-analysis of two decades: medium effects on beliefs, attitudes and intentions. Ratcliff and Sun (2020): narratives elicit less counterarguing. Customer and creator stories beat brand stories (42% versus 17% completion, practitioner data).
+- Misuse: stories carry weak facts further (Krause and Rucker 2020); that is an ethics problem, not a technique.
+- Neighbours: persuasion knowledge, reactance, liking.
+
+**Parasocial relationship — robust in the influencer literature.** Horton and Wohl (1956): one-sided bonds with media personas predict credibility and purchase intent (Lou and Kim 2019). Congruence between creator and brand matters; self-disclosure strengthens the bond and buffers incongruence but backfires when it reads as manipulative (Buvár et al. 2026).
+- Use: congruent creators, told their way; boost organic posts that already resonated.
+- Neighbours: unity, liking, authority.
+
+## Platform signals (platform, first-party, not psychology)
+
+What platforms say they count: Instagram, watch time, likes and sends (sends matter more for non-followers; Reels: watched to the end; Feed: dwell); TikTok, watched in full versus skipped; X (published code, 2026), copy-link 20, reply 5, like 0.7, with heavy penalties for "not interested"; YouTube, watch time weighted by satisfaction; LinkedIn, dwell. Likes are the cheapest signal everywhere; sends are reciprocity and identity; saves are future utility; watching to the end is open loops without dead seconds; dwell is carousel depth. Misleading hooks win a click and lose the viewer. For paid ads these shape delivery quality and cost rather than organic rank.
+
+**Principle: fit the behaviour the platform counts.** Decide which counted behaviour the creative is for (finish, send, save, reply, dwell) before writing it, then measure that behaviour. Details and numbers: `formats-social.md`.

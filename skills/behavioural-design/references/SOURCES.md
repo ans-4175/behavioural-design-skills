@@ -39,6 +39,21 @@ Behavioural-design was built from a research pass on 24 December 2026 (22 topics
 - FTC (2022). Bringing Dark Patterns to Light. EU Digital Services Act, Article 25 (2024). Indonesia: UU 8/1999; PP 80/2019 (PMSE).
 - Dark patterns and generative AI (2026): https://sci-cult.net/index.php/cult/article/download/2682/2946/18035
 
+## Social formats (short-form video, carousels, static posts)
+
+- Aubin Le Quéré, M., Matias, J. N. (2025). When curiosity gaps backfire. Scientific Reports 15:994. https://doi.org/10.1038/s41598-024-81575-9 (Upworthy archive, 8,977 experiments)
+- Friestad, M., Wright, P. (1994). The persuasion knowledge model. JCR 21. Eisend, M., Tarrahi, F. (2022), meta-analysis of 173 samples. Van Reijmersdal, E. A. et al. (2016), three resistance routes. Hübner, M., Henseler, J., Thalmann, J. (2026). Consumers' perception of native advertising on social media. Journal of Marketing Communications. https://doi.org/10.1080/13527266.2026.2648839
+- Green, M. C., Brock, T. C. (2000). JPSP 79. Van Laer, T., de Ruyter, K., Visconti, L. M., Wetzels, M. (2014). The extended transportation-imagery model. JCR 41. Ratcliff, C. L., Sun, Y. (2020). Krause, R. J., Rucker, D. D. (2020) on stories and weak facts.
+- Horton, D., Wohl, R. R. (1956). Lou, C., Kim, H. K. (2019). Frontiers in Psychology 10:2567. Buvár, Á. et al. (2026). Journal of Interactive Advertising 26(3). https://doi.org/10.1080/15252019.2026.2656658
+- Analytics at Meta (2023). Creative fatigue: managing repeated exposures. https://medium.com/@AnalyticsAtMeta/creative-fatigue-how-advertisers-can-improve-performance-by-managing-repeated-exposures-e76a0ea1084d ; ARF (2025). Do ads really wear out?
+- Focus Digital (2027 report). Average video completion rate by video type. https://focus-digital.co/average-video-completion-rate/ ; Increditors (2026). Hook rate and hold rate benchmarks. https://increditors.com/video-ad-hook-hold-benchmarks/ ; Zebracat (2026). Hook rate calculator. https://www.zebracat.ai/calculator/hook-rate-calculator
+- Socialinsider (2026). Instagram organic benchmarks; engagement report. https://www.socialinsider.io/social-media-benchmarks/instagram ; Eden / Dan Koe (2026). How many slides should an Instagram carousel have? 655,385 carousels. https://eden.so/blog/instagram-carousel-study/ ; Honed Reports (2026). Long carousels win. https://honedsignal.com/reports/long-carousels/
+- Mosseri, A. (Jan 2025) via Social Media Today. https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-2025/738034/ ; Instagram Ranking Explained (2023). https://about.instagram.com/blog/announcements/instagram-ranking-explained ; TikTok Newsroom (2020). https://newsroom.tiktok.com/en-us/how-tiktok-recommends-videos-for-you/ ; creators.select (2026). What to optimize for (platform signals, X code). https://creators.select/algorithms/what-to-optimize/
+- Sharethrough / Digiday (2021). 75% of people watch mobile videos on mute. https://digiday.com/sponsored/75-percent-of-people-watch-mobile-videos-on-mute/
+- Head, K. R. (2025). Short-form video use and sustained attention. IJCESA 2(4). https://doi.org/10.17605/OSF.IO/W34JG ; Sutrisno, S. S. (2025). Attention in the age of TikTok. SJSU thesis. https://doi.org/10.31979/etd.xefw-vesg
+- Pieters, R., Wedel, M., Batra, R. (2010). The stopping power of advertising. Journal of Marketing 74.
+- Social Native / Neuro-Insight / TikTok (2021). TikTok ads: more memorable and engaging. https://www.socialnative.ai/resources/articles/tiktok-ads-are-more-memorable-and-engaging-than-other-platforms (platform-commissioned)
+
 ## Marketing applications
 
 - Meta creative practice (2026): https://www.adcontrolcenter.com/learn/meta-ad-creative-hooks-formats-testing ; https://synapsebn.com/blog/why-meta-ad-creative-is-the-targeting/

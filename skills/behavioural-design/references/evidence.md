@@ -62,7 +62,7 @@ Defaults (Johnson and Goldstein 2003; Madrian and Shea 2001), anchoring, framing
 | Overjustification | contextual |
 | Goal-gradient, endowed progress | robust |
 | Zeigarnik | moderate |
-| Curiosity gap | moderate |
+| Curiosity gap | contextual (curvilinear; Aubin Le Quéré and Matias 2025) |
 | Fresh start effect | robust (field) |
 | Habit formation curve | robust |
 | Anchoring | robust |
@@ -88,6 +88,13 @@ Defaults (Johnson and Goldstein 2003; Madrian and Shea 2001), anchoring, framing
 | Messenger effect | robust (field) |
 | Reactance | robust |
 | Cognitive dissonance | moderate |
+| Persuasion knowledge (model) | robust (Eisend and Tarrahi 2022, 173 samples) |
+| Narrative transportation | robust (van Laer et al. 2014 meta-analysis) |
+| Parasocial relationship (creator ads) | robust in influencer literature |
+| Creative fatigue at the creative level | platform research (Meta 2023), consistent with habituation |
+| Platform ranking signals | platform (first-party statements, not independent research) |
+| Hook rate, hold rate, completion benchmarks | practitioner |
+| "TikTok brain" / short attention span | contested; experimental evidence mixed; "8 seconds" is a myth |
 | Behavioural priming | failed replication |
 | Ego depletion | failed replication |
 | Power posing (hormones) | failed replication |
@@ -106,4 +113,25 @@ Defaults (Johnson and Goldstein 2003; Madrian and Shea 2001), anchoring, framing
 
 ## Rule for this skill
 
-Trust what replicates across labs or in large field tests. Treat single lab studies as hypotheses. Treat practitioner benchmarks as hypotheses with a source. Say which one you are using.
+Trust what replicates across labs or in large field tests. Treat single lab studies as hypotheses. Treat practitioner benchmarks as hypotheses with a source. Treat platform statements as facts about the platform, never as evidence about people. Say which one you are using.
+
+## Format and platform evidence (for `formats-social.md`)
+
+| Claim | Status | Source and number |
+|---|---|---|
+| Hook rate averages ~25% on Meta video ads | practitioner | Zebracat 2026, 88,329 ads: 25.4% |
+| FB/IG video ads complete at ~7%; half gone before second 1 | practitioner | Focus Digital 2027, 216k plays + Google quartile data: 6.92% |
+| Sharpest hold-rate drop is 3→6 s; each doubling of length costs ~4.7 points | practitioner | Increditors 2026; Focus Digital 2027 |
+| Talking head holds 2.4× b-roll; testimonial 42% vs brand story 17% | practitioner | Focus Digital 2027 |
+| Curiosity gap is curvilinear | robust as a curve, contextual in application | Aubin Le Quéré and Matias 2025, 8,977 experiments, registered report |
+| Persuasion knowledge attenuates ad effectiveness | robust | Eisend and Tarrahi 2022, 173 samples; van Reijmersdal et al. 2016 routes |
+| Narrative lowers counterarguing | robust | van Laer et al. 2014; Ratcliff and Sun 2020 |
+| Parasocial bond → credibility → intent; self-disclosure buffers incongruence | robust in influencer literature | Lou and Kim 2019 (n=500); Buvár et al. 2026 (n=304, field experiment) |
+| Creative fatigue: ~−45% click likelihood after 4 repeat exposures; no wear-in for direct response; fresh creative +8% CVR | platform research | Analytics at Meta 2023, (N+1)^−0.43, ~26k experimental cases |
+| Carousels: deeper decks break out more; format switch alone ≈ 0 | practitioner | Eden 2026, 655,385 carousels: 23.4% (3 slides) → ~32% (14–20); carousel 28.1% vs photo 27.6% within account |
+| Carousels lead saves and views; Reels lead comments; images decline | practitioner | Socialinsider 2026, 67.5M posts |
+| "64% finish 8 slides, 24% finish 20" | untraceable | no primary source found (Honed Reports 2026) |
+| 75% often watch muted; captions +56% comprehension | practitioner (vendor research) | Sharethrough/Digiday 2021, n=750 |
+| IG: watch time, likes, sends; TikTok: finished; X: copy-link 20 vs like 0.7 | platform | Mosseri Jan 2025; TikTok 2020; X code 2026 |
+| Short-form use impairs attention | contested | Head 2025 review (correlational); Sutrisno 2025 (N=110) found no effect; "8 seconds" has no source |
+| TikTok TopView +40% detail memory vs TV | platform (commissioned, n=57) | Neuro-Insight via TikTok 2021 |

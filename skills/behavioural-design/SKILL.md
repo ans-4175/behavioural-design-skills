@@ -20,6 +20,7 @@ Ground every claim in three things: a **named principle**, its **evidence status
 | `references/frameworks.md` | DIAGNOSE and GUIDE. The six-layer working order; Fogg, Hook, COM-B, CREATE, Four Forces, EAST/MINDSPACE, nudge tools, Octalysis, SDT, Rogers; which to use when; how they conflict |
 | `references/patterns-product.md` | The work touches onboarding, activation, engagement, habit, retention, paywalls, notifications, forms, trust |
 | `references/patterns-marketing.md` | The work touches ads, campaigns, go-to-market, customer research, segmentation, sales pitches, demand generation |
+| `references/formats-social.md` | The work touches Reels, TikTok, Shorts, carousels or static feed posts: retention curves, hook typology, persuasion knowledge, creator and story ads, carousel depth, platform signals, creative fatigue |
 | `references/research-methods.md` | You need evidence: switch interviews, research biases, behavioural segmentation, self-report versus behavioural data, A/B power |
 | `references/ethics.md` | AUDIT always; any GUIDE or DECIDE that touches defaults, scarcity, urgency, social proof, subscriptions, notifications |
 | `references/evidence.md` | Before you rely on a principle. Status labels, replication numbers, what failed, how to read a study |
@@ -37,6 +38,10 @@ Start from the situation, not from the list.
 | "Prospects like the demo but don't buy" | Four Forces (anxiety, habit), status quo inertia, reciprocity, commitment ladder; `patterns-marketing.md` sales |
 | "We can't get past early adopters" | Rogers attributes and adopter groups, whole product, observability; chasm is a hypothesis; `frameworks.md` |
 | "The ad gets impressions but no clicks" | Pattern interrupt, curiosity gap, direct call-out, funnel-stage match, hook rate; `patterns-marketing.md` ads |
+| "Reels/TikTok hook fails or nobody finishes the video" | `formats-social.md`: the 3–6 second cliff, four curve shapes, hook typology with status, dead seconds |
+| "Carousel gets likes but no saves or sends" | `formats-social.md`: depth (10+ slides when real), slide 1 stands alone, one idea per slide, caption 400+ |
+| "Creative looks fine but gets skipped like an ad" | `formats-social.md`: persuasion knowledge, ad tells versus disclosure, native and creator style |
+| "Winning creative is fatiguing" | `formats-social.md`: Meta's creative-level fatigue numbers, no wear-in for direct response, rotate hook types |
 | "Demand is quiet" | Trigger moments and intent data, push of the situation, timing (fresh start), problem-awareness content; `patterns-marketing.md` demand |
 | "Is this manipulative?" | `ethics.md`: libertarian paternalism test, Manipulation Matrix, Mathur taxonomy, sludge |
 | "Which of these effects is actually real?" | `evidence.md`: status table, Many Labs, SCORE, what failed |

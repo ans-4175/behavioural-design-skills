@@ -33,6 +33,8 @@ Most behavioural-design advice is a 2014 blog post with a logo. This one reads t
 /behavioural-design audit our pricing page (screenshot attached)
 /behavioural-design audit: is our cancellation flow a dark pattern?
 /behavioural-design decide: loss-framed reminder or progress-framed reminder for lapsed users?
+/behavioural-design audit: why does our Reel lose 60% of viewers between seconds 3 and 6?
+/behavioural-design guide: a 10-slide carousel that earns saves, not just likes
 /behavioural-design guide: switch interview guide for our distributor segment
 ```
 
@@ -48,9 +50,9 @@ Ethics: pass, provided the first-week outcome is real
 
 ## The usual suspects
 
-Fogg (B=MAP) · Hook Model · COM-B · CREATE · Four Forces of Progress · EAST / MINDSPACE · nudge and choice architecture · SDT · Octalysis · Rogers · Cialdini · hyperbolic discounting · fresh start · anchoring · default · social proof · reactance · Mathur's dark patterns
+Fogg (B=MAP) · Hook Model · COM-B · CREATE · Four Forces of Progress · EAST / MINDSPACE · nudge and choice architecture · SDT · Octalysis · Rogers · Cialdini · hyperbolic discounting · fresh start · anchoring · default · social proof · reactance · persuasion knowledge · narrative transportation · Mathur's dark patterns
 
-Reciting all forty would be a lecture. It applies the 2–5 that fit your problem, in a fixed order of preference: **ability before motivation** (make it easier before you make it more attractive), **architectural before campaign** (defaults and integrations persist; messages fade), and **never fabricate scarcity, urgency or social proof** (a hard rule, not a preference).
+Reciting all forty would be a lecture. It applies the 2–5 that fit your problem, in a fixed order of preference: **ability before motivation** (make it easier before you make it more attractive), **architectural before campaign** (defaults and integrations persist; messages fade), **fit the behaviour the platform counts** (finish, send, save, dwell, not "engagement"), and **never fabricate scarcity, urgency or social proof** (a hard rule, not a preference).
 
 ## Where it stops
 
@@ -104,6 +106,7 @@ skills/behavioural-design/
     frameworks.md             six-layer working order; 13 frameworks; which when; how they conflict
     patterns-product.md       lifecycle: activation, engagement, habit, retention, paywalls, notifications, forms, trust
     patterns-marketing.md     ads, campaigns, GTM, customer research, segmentation, pitches, demand gen
+    formats-social.md          Reels/TikTok/Shorts, carousels, static posts: retention curves, hook typology, persuasion knowledge, creators, platform signals, fatigue
     research-methods.md       switch interviews, research biases, behavioural segmentation, test power
     ethics.md                 three tests, Mathur taxonomy, sludge, regulation, AI risk, the gate
     evidence.md               status labels, replication numbers, what failed, how to read a study
