@@ -76,6 +76,7 @@ Behavioural goal: be in front of people when push occurs, shape pull beforehand,
 - **Timing.** Temporal landmarks: Mondays, the 1st, fiscal-year start, right after an incident (fresh start effect).
 - **Shape push honestly.** Problem-awareness content (Schwartz 1 → 2) names a problem that already exists: a cost-of-status-quo calculator, a benchmark, industry research. Fabricating a problem is fear-mongering; naming a real one is not.
 - **Shape pull.** The after-state, the mechanism ("why this works"), aspiration.
+- **Ungated first result.** A calculator, checker or grader that gives a usable answer without a form; ask for the email to save or extend it (reciprocity, robust; commitment, robust). A weak result behind a long form reverses the effect.
 - **Lower anxiety.** Security page, ROI calculator, case studies from the same segment, guarantee, a small paid trial, demo, SLA.
 - **Lower habit.** Migration page, import, integration with the incumbent, "switch in ten minutes", dual-run.
 - **Nurture as a sequence of cues, not spam.** Each email: a cue (trigger) → a small action (commitment) → a reward (a genuinely useful insight: reciprocity) → an investment (data, preferences). Variable rewards here must still be valuable; otherwise habituation, then unsubscribe (reactance).

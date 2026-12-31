@@ -33,6 +33,10 @@ Start from the situation, not from the list.
 |---|---|
 | "Users sign up but don't come back" | Hook Model, habit context (Lally), investment, fresh start, notifications; `patterns-product.md` |
 | "They drop off at step 3 of the form" | CREATE (Ability, Timing), default, friction, chunking; `frameworks.md` |
+| "They leave at the sign-up wall" | Value before the account, reciprocity, commitment; `patterns-product.md` activation |
+| "Free users never see what Pro is worth" | Reverse trial, endowment, concrete offers; `patterns-product.md` monetisation |
+| "They quit after breaking a streak" | Slack and repair, habit curve; `patterns-product.md` retention |
+| "They don't trust an instant or AI-generated result" | Labor illusion with real steps only, authority; `principles.md` family E |
 | "Nobody picks the plan we want" | Anchoring, decoy/compromise, default, choice overload (contextual); `patterns-product.md` paywalls |
 | "People open the email but don't click" | CREATE (Reaction, Evaluation), messenger, curiosity gap, one action; `patterns-marketing.md` campaigns |
 | "Prospects like the demo but don't buy" | Four Forces (anxiety, habit), status quo inertia, reciprocity, commitment ladder; `patterns-marketing.md` sales |

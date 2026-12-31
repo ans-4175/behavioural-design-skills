@@ -63,10 +63,13 @@ Defaults (Johnson and Goldstein 2003; Madrian and Shea 2001), anchoring, framing
 | Goal-gradient, endowed progress | robust |
 | Zeigarnik | moderate |
 | Curiosity gap | contextual (curvilinear; Aubin Le Quéré and Matias 2025) |
+| Logged streaks; repair and slack | contextual (Silverman and Barasch 2023, seven studies; Sharif and Shu 2017) |
 | Fresh start effect | robust (field) |
 | Habit formation curve | robust |
 | Anchoring | robust |
 | Framing gain/loss | robust |
+| Percentage vs concrete offer ("2 months free") | contextual (Chen et al. 2012 field and lab; mixed across categories) |
+| Reverse trial (premium first) | contextual (Koch and Benlian 2017, one online experiment, n = 225); vendor lift figures are practitioner |
 | Loss aversion (general) | controversial |
 | Endowment effect | robust (mechanism debated) |
 | Sunk cost | robust |
@@ -82,6 +85,8 @@ Defaults (Johnson and Goldstein 2003; Madrian and Shea 2001), anchoring, framing
 | Descriptive vs injunctive norms | robust (with boomerang) |
 | Social proof | robust |
 | Reciprocity | robust |
+| Labor illusion / operational transparency | contextual (Buell and Norton 2011, simulated; Buell, Kim and Tsay 2017, field and lab in food service) |
+| Value before sign-up | practitioner (NN/g), built on reciprocity and commitment |
 | Authority | robust |
 | Liking / similarity | moderate |
 | Unity | moderate |

@@ -7,10 +7,10 @@ The five families group principles by mechanism, not by the book they came from:
 | Family | Mechanism | Members | Note |
 |---|---|---|---|
 | A. Cost and ease | Effort, attention and inertia are limited | default, friction, status quo, chunking, choice overload, decoy | Most robust, cheapest, lowest ethical risk |
-| B. Motivation and reward | Reinforcement and psychological needs | schedules, variable reward, SDT, goal-gradient, curiosity gap, fresh start, overjustification | Where retention lives; where manipulation starts |
+| B. Motivation and reward | Reinforcement and psychological needs | schedules, variable reward, SDT, goal-gradient, streaks and slack, curiosity gap, fresh start, overjustification | Where retention lives; where manipulation starts |
 | C. Decision and framing | Judgement depends on reference points | anchoring, framing, loss aversion, endowment, sunk cost, IKEA effect, peak-end, scarcity, mere exposure, identifiable victim, fluency | The engine of pricing and offers |
 | D. Time and consistency | The future is discounted; the self wants coherence | hyperbolic discounting, commitment, implementation intentions, norms | Retention, compliance, staged campaigns |
-| E. Social and identity | People are group animals | social proof, reciprocity, authority, liking, unity, messenger, reactance, dissonance | Ads, testimonials, community, pitches |
+| E. Social and identity | People are group animals | social proof, reciprocity, labor illusion, authority, liking, unity, messenger, reactance, dissonance | Ads, testimonials, community, pitches |
 
 ## Family A: cost and ease
 
@@ -59,6 +59,11 @@ The five families group principles by mechanism, not by the book they came from:
 
 **Goal-gradient — robust.** Effort rises near the goal (Hull 1932; Kivetz, Urminsky and Zheng 2006). Endowed progress (Nunes and Drèze 2006): a 10-stamp card with 2 free stamps completed 34% vs 19%. Lives in `interaction-design`; apply with honesty (fake "70% complete" is a lie, not a nudge).
 
+**Logged streaks and slack — contextual.** Silverman and Barasch (2023), seven studies: a visible intact streak raises the next repetition, a visible broken one lowers it, whatever the person actually did. In study 7, 93% continued with an intact streak, 69% with a broken one, 85% when it could be repaired. Sharif and Shu (2017): goals with an explicit emergency reserve ("slack with a cost") are preferred and raise persistence, because people avoid spending the reserve.
+- Product: a small stated reserve, a repair path, lifetime progress that a miss cannot erase. Marketing: challenges with built-in skip days.
+- Misuse: selling the repair at the moment of panic; streaks on behaviour the user does not value.
+- Neighbours: habit formation (one missed day is harmless), loss aversion, sunk cost, `ethics.md` Black Hat.
+
 **Zeigarnik — moderate, mixed replication.** Open loops stay in mind; requires autosave and real resumability. `interaction-design`.
 
 **Curiosity gap — contextual, curvilinear.** Loewenstein (1994): curiosity arises when a felt gap in knowledge becomes salient. The mechanism behind hooks and open loops, but not a rule: Aubin Le Quéré and Matias (2025), a registered-report meta-analysis of 8,977 headline experiments (Upworthy archive), found that concreteness raises click-through only when the baseline is too vague, and lowers it once headlines are already too concrete; curiosity peaks at middling confidence about the answer (Kang et al. 2009). Nine earlier experiments disagreed because they treated the gap as binary. Too vague also draws platform penalties and persuasion knowledge.
@@ -82,6 +87,8 @@ The five families group principles by mechanism, not by the book they came from:
 - Neighbours: decoy, compromise.
 
 **Framing gain versus loss — robust.** Many Labs 2 replicated the Asian-disease framing. "Save Rp300k" and "don't waste Rp300k" are not equivalent. Neighbours: loss aversion (below), reactance.
+- **Percentages are processed badly — contextual.** Chen et al. (2012): people neglect the base of a percentage; in a retail field experiment "50% more" sold 73% more than an economically similar 35% discount. Results reverse by category and price (Yao 2024 tabulates mixed findings), so "2 months free" against "save 16.7%" is a variant to test, not a law.
+- Misuse: a frame that hides the total or the billing term.
 
 **Loss aversion as a general law — controversial.** Kahneman and Tversky (1979) proposed λ > 1. Gal and Rucker (2018): current evidence does not support losses being generally more impactful than gains; status quo, endowment and the risky bet premium have other explanations. Mukherjee (2019): losses loom larger only at large magnitudes; Harinck et al. (2007) found reversal for small amounts. Kermer et al. (2006): people predict losses to hurt more than they actually do (an affective-forecasting asymmetry).
 - Use: loss framing is a variant to test, not a default that is assumed stronger. "Cost of inaction" copy is a hypothesis.
@@ -134,6 +141,11 @@ The five families group principles by mechanism, not by the book they came from:
 **Reciprocity — robust.** Regan (1971): a Coke doubled raffle-ticket purchases, returning several times its price. Strohmetz et al. (2002): one mint +3% tips, two mints +14%, one mint then a personalised second +23%. First, personal, unexpected.
 - Product and marketing: genuinely useful free content, an audit, an insight before the pitch. Misuse: samples followed by guilt-trips invite reactance.
 - Neighbours: liking, commitment.
+
+**Labor illusion (operational transparency) — contextual.** Buell and Norton (2011), five simulated-service experiments (travel, dating): people can prefer a slower site that shows its work to an instant one with identical results. The path is perceived effort, then reciprocity. Buell, Kim and Tsay (2017) found support in food service, field and lab, though seeing the process alone did not raise perceived value in the first field experiment.
+- Product: for high-stakes or hard-to-verify results (search, audits, AI output), name the real steps and counts while they run, and keep "what we checked" beside the result. Marketing: show how the thing is made.
+- Misuse: invented steps, padded delays, "checking 42 sources" when nothing is checked. That is deception, a B4.
+- Neighbours: reciprocity, Doherty and the loading ladder (`interaction-design`).
 
 **Authority — robust.** Bickman (1974): same instruction, civilian obeyed by about a third, milkman by over half, guard by 9 of 10. Real estate: receptionists naming colleagues' credentials, +20% appointments, +15% contracts.
 - Product: expertise badges, "recommended by", credentials on profiles. Marketing: have a third party state your credibility before you speak.

@@ -21,6 +21,8 @@ Behaviour by lifecycle stage. For each stage: the behavioural goal, the principl
 - **Minimum viable action.** The shortest version of the target action that still tests the hypothesis. "Send one invoice" not "set up your billing".
 - **Endowed progress.** Nunes and Drèze (2006): 34% vs 19% completion when two of ten stamps were pre-filled. Legitimate when the progress is real (profile actually 40% filled because of imported data). A lie when invented.
 - **Commitment device.** Ask for one small, voluntary, active choice at the start (a goal, a reason). Cialdini's conditions: voluntary, active, public where appropriate, in writing.
+- **Value before the account.** Let people run the core action once before sign-up, then ask at the moment there is something to save ("Save this report"). Small yes, then a consistent larger one (commitment, robust); value first (reciprocity, robust). Login walls up front test badly (NN/g, practitioner). Keep the guest's work through sign-up, and say before they start if the result will not be saved. Exceptions: banking, email, anything private by nature.
+- **Show the work on high-stakes results.** Real steps and counts while an audit, search or AI answer runs (labor illusion, contextual). Never add delay to a result that is ready.
 - **Defaults at every decision point.** Name what happens if the user skips. Helpful default for the user, not for the provider.
 
 ## Engagement
@@ -42,6 +44,7 @@ Behaviour by lifecycle stage. For each stage: the behavioural goal, the principl
 
 - **Investment that stores value.** Data, customisation, history, connections the user would lose by leaving (Hook's investment; endowment; IKEA effect).
 - **Loss framing as a tested variant.** "Your 12-day streak will reset" is a Black Hat lever (Octalysis 8); it works and it burns. Pair it with White Hat reasons to return (progress, mastery, people).
+- **Streaks need a safety net.** State a small reserve up front ("2 skip days a month"), offer a one-tap repair after a miss, and keep lifetime progress visible (logged streaks and slack, contextual). The missed-day screen offers the next action, not blame. Do not charge for the repair in the moment of loss; let users turn the streak off.
 - **Sunk cost prison is a retention illusion.** Users who stay only because they have invested will leave the moment they find the exit, and they will not come back. Measure enjoyment and voluntary return, not only retention.
 - **Re-engagement on temporal landmarks.** Mondays, the 1st, after a holiday (fresh start effect). Messenger: who signs the email matters.
 
@@ -51,6 +54,9 @@ Behaviour by lifecycle stage. For each stage: the behavioural goal, the principl
 - **Decoy and compromise.** A middle tier designed as the compromise; a high tier that makes it look reasonable. A tier that is never meant to sell is a fake decoy.
 - **Default plan.** The pre-selected plan is a recommendation; it must be the one most users would choose with full information.
 - **Present bias.** A small paid trial converts better than a free one (paying now reduces discounting of the value); be explicit about what happens at the end. Forced continuity (silent auto-renew, hidden cancellation) is a dark pattern and regulated (FTC negative option rule history, DSA Art. 25, consumer law).
+- **Reverse trial.** Start new users on the full paid version for a fixed period, then drop to the free plan. In a contest-based experiment (Koch and Benlian 2017, n = 225) premium-first converted better than free-first, more so when the two versions were similar (contextual; test it). It needs a free plan worth landing on and value that shows within the trial. State the end date on day one, remind before the drop, charge nothing without a new yes, and keep the user's work readable and exportable afterwards.
+- **Concrete offers.** Test "2 months free" against "save 16.7%" (framing robust; this wording contextual). Show the total and billing term next to either, and check the arithmetic: 2 of 12 months is 16.7%.
+- **Honour the limit.** When real capacity reaches zero, close the offer and switch the button to "Join the waitlist"; say what joining means and when they will hear back. Read the count from live data. A limit that never closes is fake scarcity.
 - **Mental accounting.** "Rp30rb a day" against a different mental account than "Rp900rb a month"; both must be true and legible.
 
 ## Notifications
